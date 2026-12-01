@@ -12,7 +12,7 @@ The working Streamlit app includes configurable review rules, complete roster co
 ## Start here
 
 - **Reviewers:** open the [shared Streamlit app](https://nepequsuieu8cbvkfunzsw.streamlit.app), choose **Practice review**, and click **Run AI review**. No key/model setup is needed on the configured shared app. Open **Sources for this priority** to check cited comments and patch changes; download the report or full JSON run record above the priorities.
-- **Developers:** follow the local setup below, then use the short [contributor guide](CONTRIBUTING.md) to find the right file and run checks. Offline tests need no API key.
+- **Developers:** follow the local setup below, then use the short [contributor guide](CONTRIBUTING.md) to find the right file and run checks. Offline tests don't need an API key.
 
 - [Final usability checks and screenshots](docs/usability_review.md)
 - [Simplest architecture and exact file responsibilities](docs/architecture.md)
